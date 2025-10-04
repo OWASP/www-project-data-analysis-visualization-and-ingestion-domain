@@ -1,0 +1,25 @@
+audience:
+  - breaker
+  - builder
+leaders:
+  - name: Brian Glas
+    email: brian.glas@owasp.org
+    github: infosecdad
+  - name: Daniel Ting
+    email: daniel.ting@owasp.org
+    github: hellodanielting
+level: 2
+name: OWASP Data Analysis Visualization and Ingestion Domain (DAVID)
+pitch: A community project to support the data analysis and visualization needs of open source projects.
+repositories:
+  - name: www-project-data-analysis-visualization-and-ingestion-domain
+    url: https://github.com/OWASP/www-project-data-analysis-visualization-and-ingestion-domain
+    description: OWASP Foundation Web Repository
+tags:
+  - data
+  - analysis
+  - ingestion
+  - visualization
+  - david
+type: tool
+website: https://owasp.org/www-project-data-analysis-visualization-and-ingestion-domain
